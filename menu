@@ -1,0 +1,8 @@
+[begin] (Brisa Linux)
+ [exec] (Terminal) {xterm -fa Monospace -fs 12 -bg "#102031" -fg "#d9fff2"}
+ [exec] (Arquivos) {pcmanfm /home/brisa}
+ [exec] (Editor de texto) {mousepad}
+ [separator]
+ [workspaces] (Mesas)
+ [exec] (Ajuda) {mousepad /opt/brisa/ajuda.txt}
+[end]

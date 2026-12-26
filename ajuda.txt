@@ -1,0 +1,10 @@
+BRISA  /  Debian Linux
+
+Clique com o botão direito no fundo da área de trabalho
+para abrir o terminal, o editor ou os arquivos.
+
+Use Alt + Tab para alternar entre janelas.
+A conta brisa não tem privilégios administrativos.
+
+No plano gratuito do Render, copie seu trabalho antes de sair.
+Os arquivos locais podem desaparecer quando a instância parar.
